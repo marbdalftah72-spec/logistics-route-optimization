@@ -1,0 +1,14 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="logistics-route-optimization"
+version="1.0.0"
+description="Logistics route optimization platform: VRP, TSP, clustering, scheduling, costing, reporting"
+readme="README.md"
+requires-python=">=3.10"
+license={text="MIT"}
+[project.scripts]
+logistics-opt="logistics_route_opt.cli:main"
+[tool.setuptools.packages.find]
+include=["logistics_route_opt*"]
