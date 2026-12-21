@@ -45,3 +45,14 @@ print(api.report(plan))
 | cli | argparse command line |
 
 See `docs/` for architecture, algorithms, and API reference. MIT licensed.
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Logistics Route Optimization cover](https://capsule-render.vercel.app/api?type=waving&color=0:ff9966,100:ff5e62&height=160&section=header&text=Logistics%20Route%20Optimization&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Logistics Route Optimization repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=logistics-route-optimization&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
